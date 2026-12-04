@@ -306,29 +306,51 @@
       "id": "12",
       "title": "Как организовать тестирование на MacBook и Mac mini",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "тестирование",
+        "Mac mini",
+        "MacBook",
+        "очередь"
+      ],
+      "path": "/posts/distributed-test-runners/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Эксплуатационная приемка подтверждена; экономия времени не измерена",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "test-evidence-reuse",
+        "cloud-development",
+        "state-snapshot"
+      ],
+      "prompts": [
+        "/prompts/#prompt-distributed-test-runners"
+      ]
     },
     {
       "id": "13",
       "title": "Почему воспроизводимость окружения важнее обновления зависимостей",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "Node.js",
+        "Vite",
+        "воспроизводимость",
+        "тестирование"
+      ],
+      "path": "/posts/reproducible-environments/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Установка и приемка подтверждены отчетами; локальные файлы не прочитаны",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "distributed-test-runners",
+        "test-evidence-reuse",
+        "engineering-improvement"
+      ],
+      "prompts": [
+        "/prompts/#prompt-reproducible-environments"
+      ]
     },
     {
       "id": "14",
@@ -411,99 +433,176 @@
       "id": "17",
       "title": "Как превратить историю ошибок в инженерную базу знаний",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "история ошибок",
+        "Git",
+        "инварианты",
+        "регрессии"
+      ],
+      "path": "/posts/engineering-error-history/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Исторический индекс и группы приняты; классификация продолжается",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "engineering-improvement",
+        "agent-memory",
+        "knowledge-curator"
+      ],
+      "prompts": [
+        "/prompts/#prompt-engineering-error-history"
+      ]
     },
     {
       "id": "18",
       "title": "Как находить ошибки архитектуры до написания кода",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "формальная верификация",
+        "инварианты",
+        "конкурентность",
+        "модели"
+      ],
+      "path": "/posts/architecture-counterexamples/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Ограниченные модели и тесты приняты; полная корректность не доказана",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "engineering-error-history",
+        "engineering-improvement",
+        "distributed-test-runners"
+      ],
+      "prompts": [
+        "/prompts/#prompt-architecture-counterexamples"
+      ]
     },
     {
       "id": "19",
       "title": "Как ускорять SQL-запросы на реальных измерениях",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "SQL",
+        "PostgreSQL",
+        "производительность",
+        "эксперименты"
+      ],
+      "path": "/posts/sql-measured-optimization/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Два изменения доставлены по отчету; замеры на синтетической базе",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "engineering-improvement",
+        "reproducible-environments",
+        "delivery-audit"
+      ],
+      "prompts": [
+        "/prompts/#prompt-sql-measured-optimization"
+      ]
     },
     {
       "id": "20",
       "title": "Как не терять написанный код при слиянии и выкатывании",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "доставка",
+        "Git",
+        "развертывание",
+        "аудит"
+      ],
+      "path": "/posts/delivery-audit/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Аудит и правила приняты; восстановление отдельных изменений продолжается",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-effectiveness",
+        "state-snapshot",
+        "test-evidence-reuse"
+      ],
+      "prompts": [
+        "/prompts/#prompt-delivery-audit"
+      ]
     },
     {
       "id": "21",
       "title": "Как спроектировать самообучающийся продукт",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "самообучение",
+        "эксперименты",
+        "память",
+        "стратегии"
+      ],
+      "path": "/posts/self-learning-product/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Архитектура исследована; части приняты за выключенными флагами",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "conversion-diagnostics",
+        "engineering-improvement",
+        "agent-memory"
+      ],
+      "prompts": [
+        "/prompts/#prompt-self-learning-product"
+      ]
     },
     {
       "id": "22",
       "title": "Как анализировать причины низкой конверсии вместо случайного изменения промптов",
       "category": "Маркетинг",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "конверсия",
+        "воронка",
+        "интервал Уилсона",
+        "эксперименты"
+      ],
+      "path": "/posts/conversion-diagnostics/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Исследовательский модуль проверен адресно; рабочая интеграция не подтверждена",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "self-learning-product",
+        "agent-costs",
+        "model-routing"
+      ],
+      "prompts": [
+        "/prompts/#prompt-conversion-diagnostics"
+      ]
     },
     {
       "id": "23",
       "title": "Как ускорить смысловой поиск и повысить его точность",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "семантический поиск",
+        "векторы",
+        "ранжирование",
+        "производительность"
+      ],
+      "path": "/posts/semantic-search-optimization/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Исторический эксперимент подтвержден; доставка замены отмечена оператором",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "sql-measured-optimization",
+        "delivery-audit",
+        "conversion-diagnostics"
+      ],
+      "prompts": [
+        "/prompts/#prompt-semantic-search-optimization"
+      ]
     },
     {
       "id": "24",
