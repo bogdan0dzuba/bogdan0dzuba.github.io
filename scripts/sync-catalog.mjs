@@ -13,6 +13,9 @@ for(const a of items){
  for(const field of ["categories","tags"]){const v=a[field]||[];if(v.some(x=>typeof x!=="string"||!normalize(x))||new Set(v.map(normalize)).size!==v.length)errors.push("Invalid or duplicate "+field+": "+a.path)}
  if(!/^\/assets\/covers\/[a-z0-9-]+\.svg$/.test(a.cover||"")||!fs.existsSync(path.join(root,(a.cover||"").replace(/^\//,""))))errors.push("Missing cover: "+a.path);
  const articlePath=path.join(root,a.path.slice(1),"index.html");if(!fs.existsSync(articlePath)){errors.push("Missing article: "+a.path);continue}
+ const page=fs.readFileSync(articlePath,"utf8"), label=page.match(/<article\b[\s\S]*?<div class="meta"><span>([^<]*)<\/span>/)?.[1];
+ if(label!==a.categories.join(" · "))errors.push("Article category mismatch: "+a.path);
+ if(a.categories.some(c=>["разработка","автоматизация"].includes(normalize(c))))errors.push("Overly broad category: "+a.path);
  if(!sitemap.includes("<loc>https://bogdan0dzuba.github.io"+a.path+"</loc>"))errors.push("Missing sitemap entry: "+a.path);
  for(const p of a.prompts||[]){const id=p.split("#")[1];if(!id||!prompts.includes('id="'+id+'"'))errors.push("Missing prompt: "+p)}
 }
