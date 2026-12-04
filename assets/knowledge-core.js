@@ -1,4 +1,4 @@
-/* Living knowledge: a local, dependency-free 3D particle scene on Canvas 2D. */
+/* Living knowledge: approved reference texture with continuous Canvas animation. */
 (() => {
   'use strict';
   const panel = document.querySelector('.hero-art');
@@ -35,7 +35,46 @@
   const streams=Array.from({length:44},(_,i)=>({x:(i+.3+random()*.5)/44,offset:random()*1.8,speed:.035+random()*.075,len:5+Math.floor(random()*12),phase:random()*TAU,chars:Array.from({length:20},()=>glyphs[Math.floor(random()*glyphs.length)])}));
   const orbits=[{angle:-.66,ry:.50,phase:.1,speed:.29},{angle:.52,ry:.48,phase:2.4,speed:-.24},{angle:1.43,ry:.52,phase:4.2,speed:.21}];
   let w=0,h=0,ratio=1,visible=true,frame=0,last=0,elapsed=0,px=0,py=0,tx=0,ty=0;
-  let backdrop=null;
+  let backdrop=null, texture=null;
+  const image=new Image();
+  image.onload=()=>{
+    const layer=document.createElement('canvas');layer.width=image.naturalWidth;layer.height=image.naturalHeight;
+    const c=layer.getContext('2d');const r=layer.width/2;
+    c.drawImage(image,0,0);
+    c.globalCompositeOperation='destination-in';
+    const mask=c.createRadialGradient(r,r,r*.88,r,r,r*.96);
+    mask.addColorStop(0,'#fff');mask.addColorStop(1,'rgba(255,255,255,0)');
+    c.fillStyle=mask;c.fillRect(0,0,layer.width,layer.height);
+    texture=layer;draw(motion.matches?0:elapsed);
+  };
+  image.src='/assets/knowledge-core-texture.webp?v=1';
+  // The anchors correspond to visible stars in the approved sphere, not random dust.
+  const stars=[[-.53,-.42],[-.18,-.56],[.25,-.61],[.51,-.37],[-.67,-.05],[-.46,.21],[-.12,.28],[.28,.35],[.63,.19],[.48,.63],[-.31,.64],[.08,.72],[-.65,.43],[.06,-.21],[.4,-.14],[-.36,-.14],[.23,.04]];
+  function drawReference(t,cx,cy,radius,breathing){
+    const roll=.10*Math.sin(t*.30)+px*.085;
+    const scale=1+.016*Math.sin(t*.88);
+    g.save();g.translate(cx,cy);g.rotate(roll);g.scale(scale*(1-.025*Math.sin(t*.36)),scale);
+    const r=radius/.925;
+    g.drawImage(texture,-r,-r,r*2,r*2);
+    // Highlight the exact luminous wave and let it breathe without changing the silhouette.
+    g.globalCompositeOperation='screen';
+    const pulse=.40+.32*Math.sin(t*1.65)+.12*Math.sin(t*.69);
+    glow(-radius*.025,radius*.035,radius*.52,Math.max(.06,pulse*.62),'rgba(220,255,190,'+Math.max(.025,pulse*.30)+')');
+    glow(0,0,radius*.15,Math.max(.06,pulse*.78),'rgba(240,255,213,'+Math.max(.04,pulse*.55)+')');
+    for(let i=0;i<stars.length;i++){
+      const [x,y]=stars[i],phase=i*2.399963;
+      const light=.12+.88*Math.pow(.5+.5*Math.sin(t*(.95+(i%5)*.24)+phase),5);
+      if(light<.23)continue;
+      glow(x*radius,y*radius,radius*(.045+light*.065),light*.68);
+      g.fillStyle='rgba(232,255,215,'+(light*.88)+')';
+      g.beginPath();g.arc(x*radius,y*radius,Math.max(.45,radius*(.004+light*.009)),0,TAU);g.fill();
+    }
+    // A very fine sweep follows the existing S-shaped ribbon.
+    const u=.5+.5*Math.sin(t*.65);
+    const sx=(u-.5)*radius*1.25,sy=-.34*sx;
+    glow(sx,sy,radius*.34,.16+.10*breathing,'rgba(170,245,188,.12)');
+    g.restore();
+  }
   function resize(){
     const b=panel.getBoundingClientRect();
     if(!b.width||!b.height)return;
@@ -43,7 +82,7 @@
     canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
     g.setTransform(ratio,0,0,ratio,0,0);
     backdrop=g.createRadialGradient(w*.50,h*.48,0,w*.5,h*.48,Math.max(w,h)*.70);
-    backdrop.addColorStop(0,'#1a3b2a');backdrop.addColorStop(.46,'#10261c');backdrop.addColorStop(1,'#0b1511');
+    backdrop.addColorStop(0,'#142d21');backdrop.addColorStop(.46,'#0d2017');backdrop.addColorStop(1,'#09140f');
     draw(elapsed);start();
   }
   function glow(x,y,r,alpha,inner){
@@ -57,7 +96,7 @@
   function draw(t){
     if(!w||!h||!backdrop)return;
     const m=Math.min(w,h),cx=w*.50+px*m*.013,cy=h*.47+py*m*.013;
-    const radius=m*.205,orb=m*.424;
+    const radius=m*.218,orb=m*.430;
     g.globalCompositeOperation='source-over';g.fillStyle=backdrop;g.fillRect(0,0,w,h);
     // Faint cascading glyphs, with no grid and no flashing.
     const fs=Math.max(9,Math.min(14,m*.025));
@@ -69,18 +108,18 @@
       for(let j=0;j<s.len;j++){
         const y=y0-j*fs*1.42;
         if(y<0||y>h)continue;
-        const a=(1-j/s.len)*centerFade*(.075+.09*(.5+.5*Math.sin(s.phase+t*.42)));
+        const a=(1-j/s.len)*centerFade*(.12+.15*(.5+.5*Math.sin(s.phase+t*.42)));
         g.fillStyle='rgba(115,210,149,'+a.toFixed(3)+')';
         g.fillText(s.chars[(j+Math.floor(t*.65+s.phase))%s.chars.length],x,y);
       }
     }
     const breathing=.5+.5*Math.sin(t*.8);
-    glow(cx,cy,m*.41,.24+breathing*.04,'rgba(77,174,113,.12)');
+    glow(cx,cy,m*.37,.18+breathing*.04,'rgba(58,149,91,.09)');
     // Orbit curves and travelling light pulses.
     for(const o of orbits){
       const a=o.angle+.045*Math.sin(t*.16+o.phase)+px*.025;
       g.beginPath();g.ellipse(cx,cy,orb,orb*o.ry,a,0,TAU);
-      g.lineWidth=Math.max(.65,m*.0018);g.strokeStyle='rgba(153,219,168,.32)';g.stroke();
+      g.lineWidth=Math.max(.65,m*.0018);g.strokeStyle='rgba(169,227,177,.44)';g.stroke();
       const p=t*o.speed+o.phase;
       for(let k=9;k>=0;k--){
         const q=p-k*.045*Math.sign(o.speed),u=orb*Math.cos(q),v=orb*o.ry*Math.sin(q);
@@ -89,7 +128,8 @@
         else{g.fillStyle='rgba(163,244,183,'+((1-k/10)*.24)+')';g.fillRect(x,y,1.3,1.3);}
       }
     }
-    // Project the point cloud after continuous rotation around two axes.
+    if(texture){drawReference(t,cx,cy,radius,breathing);}else{
+    // Procedural fallback if the approved texture cannot load.
     const theta=t*.19+px*.18, tilt=.27+py*.12;
     const co=Math.cos(theta),si=Math.sin(theta),ct=Math.cos(tilt),st=Math.sin(tilt);
     function project(p){
@@ -117,6 +157,7 @@
       const q=projected[i],a=.42+.31*(.5+.5*Math.sin(t*.85+nodes[i].phase));
       glow(q.x,q.y,m*.018,a);
       g.fillStyle='rgba(225,255,209,'+a+')';g.beginPath();g.arc(q.x,q.y,Math.max(.8,m*.0024)*q.k,0,TAU);g.fill();
+    }
     }
     // A soft bottom fade keeps the existing caption legible.
     const fade=g.createLinearGradient(0,h*.79,0,h);
