@@ -37,57 +37,108 @@
       "id": "02",
       "title": "Как организовать команду Claude, Codex и ChatGPT",
       "category": "Управление агентами",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "команда",
+        "агенты",
+        "облако",
+        "координация"
+      ],
+      "path": "/posts/agent-team/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Архитектура применяется; сквозной эффект не измерен",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-effectiveness",
+        "agent-context",
+        "cloud-development",
+        "agent-memory"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-team"
+      ]
     },
     {
       "id": "03",
       "title": "Как выбирать модель по стоимости успешного результата",
       "category": "Управление агентами",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
-      "public_sources": [],
-      "related": [],
-      "prompts": []
+      "tags": [
+        "модели",
+        "расходы",
+        "токены",
+        "промпты"
+      ],
+      "path": "/posts/model-routing/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Правило принято; универсальная экономия не доказана",
+      "public_sources": [
+        {
+          "title": "Artificial Analysis: Coding Agent Index",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-opencode"
+        }
+      ],
+      "related": [
+        "agent-costs",
+        "agent-team",
+        "agent-context"
+      ],
+      "prompts": [
+        "/prompts/#prompt-model-routing"
+      ]
     },
     {
       "id": "04",
       "title": "Один диалог — один конечный результат",
       "category": "Управление агентами",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "контекст",
+        "диалог",
+        "передача",
+        "агенты"
+      ],
+      "path": "/posts/one-thread-one-result/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Правило включено в документацию; эффект не измерен",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-context",
+        "agent-memory",
+        "agent-costs",
+        "agent-team"
+      ],
+      "prompts": [
+        "/prompts/#prompt-one-thread-one-result"
+      ]
     },
     {
       "id": "05",
       "title": "Как измерять и снижать расходы ИИ-команды",
       "category": "Управление агентами",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "расходы",
+        "токены",
+        "кеш",
+        "аналитика"
+      ],
+      "path": "/posts/agent-costs/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Измерение выполнено; автоматизация отчета в проверке",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "model-routing",
+        "one-thread-one-result",
+        "deterministic-automation"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-costs"
+      ]
     },
     {
       "id": "06",
@@ -148,29 +199,51 @@
       "id": "08",
       "title": "Как сделать ИИ-куратора общей базы знаний",
       "category": "Память агентов",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "память",
+        "куратор",
+        "документация",
+        "автоматизация"
+      ],
+      "path": "/posts/knowledge-curator/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Куратор работает; защитные исправления приняты",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-memory",
+        "agent-context",
+        "state-snapshot"
+      ],
+      "prompts": [
+        "/prompts/#prompt-knowledge-curator"
+      ]
     },
     {
       "id": "09",
       "title": "Как дать облачным агентам оперативное состояние локального сервера",
       "category": "Память агентов",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "состояние",
+        "наблюдаемость",
+        "агенты",
+        "GitHub"
+      ],
+      "path": "/posts/state-snapshot/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Снимок опубликован и прочитан из облака",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-memory",
+        "knowledge-curator",
+        "agent-team"
+      ],
+      "prompts": [
+        "/prompts/#prompt-state-snapshot"
+      ]
     },
     {
       "id": "10",
@@ -261,29 +334,52 @@
       "id": "14",
       "title": "Как переносить разработку в облако без потери контроля",
       "category": "Разработка",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "Codex",
+        "Claude",
+        "облако",
+        "тестирование",
+        "автоматизация"
+      ],
+      "path": "/posts/cloud-development/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Облачные пилоты и журнал подтверждены; ускорение не доказано",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-team",
+        "test-evidence-reuse",
+        "one-thread-one-result"
+      ],
+      "prompts": [
+        "/prompts/#prompt-cloud-development"
+      ]
     },
     {
       "id": "15",
       "title": "Как заменить ожидание и рутинные операции агентов обычными скриптами",
       "category": "Автоматизация",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
+      "tags": [
+        "скрипты",
+        "очередь",
+        "токены",
+        "автоматизация"
+      ],
+      "path": "/posts/deterministic-automation/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Кандидат в проверке; эксплуатационная экономия неизвестна",
       "public_sources": [],
-      "related": [],
-      "prompts": []
+      "related": [
+        "agent-costs",
+        "agent-team",
+        "test-evidence-reuse"
+      ],
+      "prompts": [
+        "/prompts/#prompt-deterministic-automation"
+      ]
     },
     {
       "id": "16",
