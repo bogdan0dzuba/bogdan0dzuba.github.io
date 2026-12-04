@@ -31,6 +31,10 @@
       "prompts": [
         "/prompts/#prompt-agent-effectiveness-1",
         "/prompts/#prompt-agent-effectiveness-2"
+      ],
+      "cover": "/assets/covers/agent-effectiveness.svg",
+      "categories": [
+        "Управление агентами"
       ]
     },
     {
@@ -57,6 +61,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-agent-team"
+      ],
+      "cover": "/assets/covers/agent-team.svg",
+      "categories": [
+        "Управление агентами",
+        "Автоматизация"
       ]
     },
     {
@@ -87,6 +96,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-model-routing"
+      ],
+      "cover": "/assets/covers/model-routing.svg",
+      "categories": [
+        "Управление агентами"
       ]
     },
     {
@@ -113,6 +126,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-one-thread-one-result"
+      ],
+      "cover": "/assets/covers/one-thread-one-result.svg",
+      "categories": [
+        "Управление агентами"
       ]
     },
     {
@@ -138,6 +155,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-agent-costs"
+      ],
+      "cover": "/assets/covers/agent-costs.svg",
+      "categories": [
+        "Управление агентами",
+        "Разработка"
       ]
     },
     {
@@ -167,6 +189,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-agent-memory-1"
+      ],
+      "cover": "/assets/covers/agent-memory.svg",
+      "categories": [
+        "Память агентов"
       ]
     },
     {
@@ -184,7 +210,7 @@
       "published": "2026-12-05",
       "updated": "2026-12-05",
       "publication_status": "published",
-      "evidence_status": "Код принят; качество работы не измерено",
+      "evidence_status": "Изменение принято; влияние на качество работы агентов еще не проверено",
       "public_sources": [],
       "related": [
         "agent-memory",
@@ -193,6 +219,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-agent-context"
+      ],
+      "cover": "/assets/covers/agent-context.svg",
+      "categories": [
+        "Память агентов",
+        "Управление агентами"
       ]
     },
     {
@@ -218,6 +249,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-knowledge-curator"
+      ],
+      "cover": "/assets/covers/knowledge-curator.svg",
+      "categories": [
+        "Память агентов",
+        "Автоматизация"
       ]
     },
     {
@@ -243,6 +279,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-state-snapshot"
+      ],
+      "cover": "/assets/covers/state-snapshot.svg",
+      "categories": [
+        "Память агентов",
+        "Разработка"
       ]
     },
     {
@@ -275,6 +316,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-claude-hook-performance"
+      ],
+      "cover": "/assets/covers/claude-hook-performance.svg",
+      "categories": [
+        "Автоматизация",
+        "Разработка"
       ]
     },
     {
@@ -300,6 +346,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-test-evidence-reuse"
+      ],
+      "cover": "/assets/covers/test-evidence-reuse.svg",
+      "categories": [
+        "Разработка",
+        "Автоматизация"
       ]
     },
     {
@@ -325,6 +376,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-distributed-test-runners"
+      ],
+      "cover": "/assets/covers/distributed-test-runners.svg",
+      "categories": [
+        "Разработка",
+        "Автоматизация"
       ]
     },
     {
@@ -350,6 +406,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-reproducible-environments"
+      ],
+      "cover": "/assets/covers/reproducible-environments.svg",
+      "categories": [
+        "Разработка"
       ]
     },
     {
@@ -376,6 +436,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-cloud-development"
+      ],
+      "cover": "/assets/covers/cloud-development.svg",
+      "categories": [
+        "Разработка",
+        "Управление агентами"
       ]
     },
     {
@@ -401,6 +466,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-deterministic-automation"
+      ],
+      "cover": "/assets/covers/deterministic-automation.svg",
+      "categories": [
+        "Автоматизация",
+        "Управление агентами"
       ]
     },
     {
@@ -427,6 +497,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-engineering-improvement"
+      ],
+      "cover": "/assets/covers/engineering-improvement.svg",
+      "categories": [
+        "Разработка"
       ]
     },
     {
@@ -452,6 +526,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-engineering-error-history"
+      ],
+      "cover": "/assets/covers/engineering-error-history.svg",
+      "categories": [
+        "Разработка",
+        "Память агентов"
       ]
     },
     {
@@ -477,6 +556,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-architecture-counterexamples"
+      ],
+      "cover": "/assets/covers/architecture-counterexamples.svg",
+      "categories": [
+        "Разработка"
       ]
     },
     {
@@ -502,6 +585,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-sql-measured-optimization"
+      ],
+      "cover": "/assets/covers/sql-measured-optimization.svg",
+      "categories": [
+        "Разработка"
       ]
     },
     {
@@ -527,6 +614,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-delivery-audit"
+      ],
+      "cover": "/assets/covers/delivery-audit.svg",
+      "categories": [
+        "Разработка",
+        "Автоматизация"
       ]
     },
     {
@@ -552,6 +644,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-self-learning-product"
+      ],
+      "cover": "/assets/covers/self-learning-product.svg",
+      "categories": [
+        "Разработка",
+        "Управление агентами"
       ]
     },
     {
@@ -577,6 +674,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-conversion-diagnostics"
+      ],
+      "cover": "/assets/covers/conversion-diagnostics.svg",
+      "categories": [
+        "Маркетинг"
       ]
     },
     {
@@ -602,6 +703,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-semantic-search-optimization"
+      ],
+      "cover": "/assets/covers/semantic-search-optimization.svg",
+      "categories": [
+        "Разработка"
       ]
     },
     {
@@ -631,6 +736,11 @@
       ],
       "prompts": [
         "/prompts/#prompt-portable-seo-engine"
+      ],
+      "cover": "/assets/covers/portable-seo-engine.svg",
+      "categories": [
+        "Маркетинг",
+        "Автоматизация"
       ]
     },
     {
@@ -665,6 +775,10 @@
       ],
       "prompts": [
         "/prompts/#prompt-seo-geo-visibility"
+      ],
+      "cover": "/assets/covers/seo-geo-visibility.svg",
+      "categories": [
+        "Маркетинг"
       ]
     },
     {
@@ -711,6 +825,44 @@
       ],
       "prompts": [
         "/prompts/#prompt-content-marketing-economics"
+      ],
+      "cover": "/assets/covers/content-marketing-economics.svg",
+      "categories": [
+        "Маркетинг",
+        "Автоматизация"
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Как автоматизировать выкаты скриптами вместо ИИ-агентов",
+      "category": "Автоматизация",
+      "tags": [
+        "выкаты",
+        "скрипты",
+        "разработка",
+        "автоматизация",
+        "токены",
+        "кейсы"
+      ],
+      "path": "/posts/scripted-deployments/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Реализация проверена тестами; установка и экономия пока не подтверждены",
+      "public_sources": [],
+      "related": [
+        "deterministic-automation",
+        "delivery-audit",
+        "agent-costs",
+        "test-evidence-reuse"
+      ],
+      "prompts": [
+        "/prompts/#prompt-scripted-deployments"
+      ],
+      "cover": "/assets/covers/scripted-deployments.svg",
+      "categories": [
+        "Автоматизация",
+        "Разработка"
       ]
     }
   ]
