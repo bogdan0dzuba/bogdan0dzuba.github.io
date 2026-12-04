@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "scope": "Редакционный реестр. Даты в часовом поясе Москвы; исходные публикации двух первых материалов созданы 04.12 UTC, 05.12 МСК.",
+  "updated": "2026-12-05",
+  "articles": [
+    {
+      "id": "01",
+      "title": "Как ставить ИИ задачи на результат, а не на действие",
+      "category": "Управление агентами",
+      "tags": [
+        "агенты",
+        "промпты",
+        "токены"
+      ],
+      "path": "/posts/agent-effectiveness/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Правило согласовано; слияние не подтверждено",
+      "public_sources": [
+        {
+          "title": "How to be more ambitious",
+          "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/"
+        }
+      ],
+      "related": [
+        "agent-memory",
+        "agent-context",
+        "engineering-improvement"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-effectiveness-1",
+        "/prompts/#prompt-agent-effectiveness-2"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Как организовать команду Claude, Codex и ChatGPT",
+      "category": "Управление агентами",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "03",
+      "title": "Как выбирать модель по стоимости успешного результата",
+      "category": "Управление агентами",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "04",
+      "title": "Один диалог — один конечный результат",
+      "category": "Управление агентами",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "05",
+      "title": "Как измерять и снижать расходы ИИ-команды",
+      "category": "Управление агентами",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "06",
+      "title": "Память агентов: сначала поиск, потом сложные системы",
+      "category": "Память агентов",
+      "tags": [
+        "память",
+        "поиск",
+        "контекст"
+      ],
+      "path": "/posts/agent-memory/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Пилот принят; облачный запуск индекса не подтвержден",
+      "public_sources": [
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ],
+      "related": [
+        "agent-effectiveness",
+        "agent-context",
+        "engineering-improvement"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-memory-1"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Как сократить контекст агентов на 35% без потери инструкций",
+      "category": "Память агентов",
+      "tags": [
+        "контекст",
+        "промпты",
+        "архитектура",
+        "разработка",
+        "токены"
+      ],
+      "path": "/posts/agent-context/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Код принят; качество работы не измерено",
+      "public_sources": [],
+      "related": [
+        "agent-memory",
+        "agent-effectiveness",
+        "engineering-improvement"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-context"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Как сделать ИИ-куратора общей базы знаний",
+      "category": "Память агентов",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "09",
+      "title": "Как дать облачным агентам оперативное состояние локального сервера",
+      "category": "Память агентов",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "10",
+      "title": "Ускорение хуков Claude Code без снижения безопасности",
+      "category": "Автоматизация",
+      "tags": [
+        "хуки",
+        "Claude",
+        "Code",
+        "разработка",
+        "производительность",
+        "кейсы"
+      ],
+      "path": "/posts/claude-hook-performance/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Эксперимент; слияние и эксплуатация не подтверждены",
+      "public_sources": [
+        {
+          "title": "Документация Claude Code: Hooks",
+          "url": "https://code.claude.com/docs/en/hooks"
+        }
+      ],
+      "related": [
+        "engineering-improvement",
+        "test-evidence-reuse",
+        "agent-context"
+      ],
+      "prompts": [
+        "/prompts/#prompt-claude-hook-performance"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Как перестать запускать одинаковые тесты дважды",
+      "category": "Разработка",
+      "tags": [
+        "тестирование",
+        "автоматизация",
+        "производительность",
+        "кейсы"
+      ],
+      "path": "/posts/test-evidence-reuse/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Механизм принят и включен; экономия не подтверждена",
+      "public_sources": [],
+      "related": [
+        "engineering-improvement",
+        "claude-hook-performance",
+        "agent-effectiveness"
+      ],
+      "prompts": [
+        "/prompts/#prompt-test-evidence-reuse"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Как организовать тестирование на MacBook и Mac mini",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "13",
+      "title": "Почему воспроизводимость окружения важнее обновления зависимостей",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "14",
+      "title": "Как переносить разработку в облако без потери контроля",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "15",
+      "title": "Как заменить ожидание и рутинные операции агентов обычными скриптами",
+      "category": "Автоматизация",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "16",
+      "title": "Семь этапов инженерного самоулучшения проекта",
+      "category": "Разработка",
+      "tags": [
+        "архитектура",
+        "тестирование",
+        "формальная",
+        "верификация",
+        "кейсы"
+      ],
+      "path": "/posts/engineering-improvement/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Программа принята; этапы в работе",
+      "public_sources": [],
+      "related": [
+        "agent-context",
+        "test-evidence-reuse",
+        "agent-effectiveness"
+      ],
+      "prompts": [
+        "/prompts/#prompt-engineering-improvement"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Как превратить историю ошибок в инженерную базу знаний",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "18",
+      "title": "Как находить ошибки архитектуры до написания кода",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "19",
+      "title": "Как ускорять SQL-запросы на реальных измерениях",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "20",
+      "title": "Как не терять написанный код при слиянии и выкатывании",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "21",
+      "title": "Как спроектировать самообучающийся продукт",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "22",
+      "title": "Как анализировать причины низкой конверсии вместо случайного изменения промптов",
+      "category": "Маркетинг",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "23",
+      "title": "Как ускорить смысловой поиск и повысить его точность",
+      "category": "Разработка",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "24",
+      "title": "Как создать переносимый SEO-движок без платных зависимостей",
+      "category": "Маркетинг",
+      "tags": [
+        "SEO",
+        "GEO",
+        "маркетинг",
+        "автоматизация",
+        "SQLite",
+        "Python",
+        "исследования",
+        "кейсы"
+      ],
+      "path": "/posts/portable-seo-engine/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Исторический рабочий прогон; рост трафика не доказан",
+      "public_sources": [],
+      "related": [
+        "engineering-improvement",
+        "agent-memory",
+        "agent-context"
+      ],
+      "prompts": [
+        "/prompts/#prompt-portable-seo-engine"
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Как одновременно развивать SEO и видимость в ответах ИИ",
+      "category": "Маркетинг",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    },
+    {
+      "id": "26",
+      "title": "Как автоматизировать контент-маркетинг и оценивать его экономику",
+      "category": "Маркетинг",
+      "tags": [],
+      "path": null,
+      "published": null,
+      "updated": null,
+      "publication_status": "planned",
+      "evidence_status": "Требует исследования; не опубликовано",
+      "public_sources": [],
+      "related": [],
+      "prompts": []
+    }
+  ]
+}
