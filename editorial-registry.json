@@ -637,29 +637,81 @@
       "id": "25",
       "title": "Как одновременно развивать SEO и видимость в ответах ИИ",
       "category": "Маркетинг",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
-      "public_sources": [],
-      "related": [],
-      "prompts": []
+      "tags": [
+        "SEO",
+        "GEO",
+        "аналитика",
+        "маркетинг"
+      ],
+      "path": "/posts/seo-geo-visibility/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Проект измерения и исследования рынка; рост видимости не подтвержден",
+      "public_sources": [
+        {
+          "title": "OptiAI — описание продукта и возможностей",
+          "url": "https://optiai.ru/"
+        },
+        {
+          "title": "Google Search Central — руководство по генеративному поиску",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ],
+      "related": [
+        "portable-seo-engine",
+        "content-marketing-economics",
+        "conversion-diagnostics"
+      ],
+      "prompts": [
+        "/prompts/#prompt-seo-geo-visibility"
+      ]
     },
     {
       "id": "26",
       "title": "Как автоматизировать контент-маркетинг и оценивать его экономику",
       "category": "Маркетинг",
-      "tags": [],
-      "path": null,
-      "published": null,
-      "updated": null,
-      "publication_status": "planned",
-      "evidence_status": "Требует исследования; не опубликовано",
-      "public_sources": [],
-      "related": [],
-      "prompts": []
+      "tags": [
+        "контент",
+        "SEO",
+        "экономика",
+        "автоматизация"
+      ],
+      "path": "/posts/content-marketing-economics/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Исследование рынка и проект автоматизации; эксплуатационный эффект не измерен",
+      "public_sources": [
+        {
+          "title": "Добро Маркетинг — страница услуг",
+          "url": "https://dobromarketing.ru/napisanie-seo-statey/"
+        },
+        {
+          "title": "Добро Маркетинг — публичная оферта",
+          "url": "https://dobromarketing.ru/oferta/"
+        },
+        {
+          "title": "NikAlimp — контент-завод",
+          "url": "https://nikalimp.ru/services/content-factory/"
+        },
+        {
+          "title": "СибБро — расчет стоимости контента",
+          "url": "https://sibbro.ru/seo-copywriting/"
+        },
+        {
+          "title": "UDEVY — автоматизация SEO",
+          "url": "https://udevy.ru/services/avtomatizacia_seo"
+        }
+      ],
+      "related": [
+        "portable-seo-engine",
+        "seo-geo-visibility",
+        "agent-costs"
+      ],
+      "prompts": [
+        "/prompts/#prompt-content-marketing-economics"
+      ]
     }
   ]
 }
