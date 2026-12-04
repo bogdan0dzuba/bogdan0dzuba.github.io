@@ -864,6 +864,37 @@
         "Автоматизация",
         "Разработка"
       ]
+    },
+    {
+      "id": "28",
+      "title": "Development Observatory — эталон аналитического дизайна",
+      "category": "Дизайн",
+      "tags": [
+        "дизайн",
+        "аналитика",
+        "графики",
+        "интерфейсы",
+        "референс"
+      ],
+      "path": "/posts/development-observatory/",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "publication_status": "published",
+      "evidence_status": "Визуальный ориентир выбран; применение и результаты проверки в других проектах не оценены",
+      "public_sources": [
+        {
+          "title": "Development Observatory",
+          "url": "https://development-observatory.d-bogdan.chatgpt.site/"
+        }
+      ],
+      "related": [],
+      "prompts": [
+        "/prompts/#prompt-development-observatory"
+      ],
+      "cover": "/assets/covers/development-observatory.svg",
+      "categories": [
+        "Дизайн"
+      ]
     }
   ]
 }
