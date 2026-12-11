@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Редакционный реестр. Даты в часовом поясе Москвы; исходные публикации двух первых материалов созданы 04.12 UTC, 05.12 МСК. Категории, теги и описания опубликованных материалов — единый источник каталога для пользователей и агентов.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "articles": [
     {
       "id": "01",
@@ -959,6 +959,51 @@
         "Память агентов"
       ],
       "summary": "Кейс Лиды: противоречия в инструкциях, ограничение загрузки памяти, один источник правил и безопасный план проверки расходов."
+    },
+    {
+      "id": "30",
+      "title": "Как ускорить GitHub Actions на 36% без сокращения тестов",
+      "category": "Ускорение тестов и сборок",
+      "tags": [
+        "GitHub",
+        "тестирование",
+        "производительность",
+        "эксперименты",
+        "кейсы",
+        "кеш"
+      ],
+      "path": "/posts/github-actions-speed/",
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "publication_status": "published",
+      "evidence_status": "Изменения влиты; ускорение подтверждено на 5 экспериментальных прогонах, долгосрочный эффект не измерен",
+      "public_sources": [
+        {
+          "title": "PR 219 Echo AI",
+          "url": "https://github.com/bogdan0dzuba/ech/pull/219"
+        },
+        {
+          "title": "Отчет CI-SPEED",
+          "url": "https://github.com/bogdan0dzuba/ech/blob/ecd558d615d87388a58805640d09b1a5609c507e/docs/CI-SPEED.md"
+        },
+        {
+          "title": "github-actions-hacks",
+          "url": "https://github.com/lockyer-labs/github-actions-hacks/tree/main#apt"
+        }
+      ],
+      "related": [
+        "test-evidence-reuse",
+        "scripted-deployments",
+        "distributed-test-runners"
+      ],
+      "prompts": [
+        "/prompts/#prompt-github-actions-speed"
+      ],
+      "cover": "/assets/covers/github-actions-speed.svg",
+      "categories": [
+        "Ускорение тестов и сборок"
+      ],
+      "summary": "Кейс Echo AI: медиана проверок 217 → 138 секунд. Параллельные браузерные тесты, Chrome из образа и отказ от бесполезных оптимизаций."
     }
   ]
 }
