@@ -979,14 +979,6 @@
       "evidence_status": "Изменения влиты; ускорение подтверждено на 5 экспериментальных прогонах, долгосрочный эффект не измерен",
       "public_sources": [
         {
-          "title": "PR 219 Echo AI",
-          "url": "https://github.com/bogdan0dzuba/ech/pull/219"
-        },
-        {
-          "title": "Отчет CI-SPEED",
-          "url": "https://github.com/bogdan0dzuba/ech/blob/ecd558d615d87388a58805640d09b1a5609c507e/docs/CI-SPEED.md"
-        },
-        {
           "title": "github-actions-hacks",
           "url": "https://github.com/lockyer-labs/github-actions-hacks/tree/main#apt"
         }
@@ -1003,7 +995,7 @@
       "categories": [
         "Ускорение тестов и сборок"
       ],
-      "summary": "Кейс Echo AI: медиана проверок 217 → 138 секунд. Параллельные браузерные тесты, Chrome из образа и отказ от бесполезных оптимизаций."
+      "summary": "Практический кейс: медиана проверок 217 → 138 секунд. Параллельные браузерные тесты, Chrome из образа и отказ от бесполезных оптимизаций."
     }
   ]
 }
