@@ -974,13 +974,17 @@
       ],
       "path": "/posts/github-actions-speed/",
       "published": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-16",
       "publication_status": "published",
-      "evidence_status": "Изменения влиты; ускорение подтверждено на 5 экспериментальных прогонах, долгосрочный эффект не измерен",
+      "evidence_status": "Первый этап влит и проверен на 5 прогонах; второй этап — эксперимент, успешный промежуточный прогон, окончательная приемка и слияние не подтверждены",
       "public_sources": [
         {
           "title": "github-actions-hacks",
           "url": "https://github.com/lockyer-labs/github-actions-hacks/tree/main#apt"
+        },
+        {
+          "title": "GitHub Actions: ограничения исполнителей",
+          "url": "https://docs.github.com/en/actions/reference/limits"
         }
       ],
       "related": [
@@ -995,7 +999,7 @@
       "categories": [
         "Ускорение тестов и сборок"
       ],
-      "summary": "Практический кейс: медиана проверок 217 → 138 секунд. Параллельные браузерные тесты, Chrome из образа и отказ от бесполезных оптимизаций."
+      "summary": "Практические замеры: 217 → 138 секунд; второй эксперимент — база в памяти, распределение тестов и лимиты очереди GitHub Actions."
     },
     {
       "id": "31",
