@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Редакционный реестр. Даты в часовом поясе Москвы; исходные публикации двух первых материалов созданы 04.12 UTC, 05.12 МСК. Категории, теги и описания опубликованных материалов — единый источник каталога для пользователей и агентов.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "articles": [
     {
       "id": "01",
@@ -996,6 +996,50 @@
         "Ускорение тестов и сборок"
       ],
       "summary": "Практический кейс: медиана проверок 217 → 138 секунд. Параллельные браузерные тесты, Chrome из образа и отказ от бесполезных оптимизаций."
+    },
+    {
+      "id": "31",
+      "title": "Как ускорить 4 000 серверных тестов в 3 раза с pytest-xdist",
+      "category": "Ускорение тестов и сборок",
+      "tags": [
+        "GitHub",
+        "тестирование",
+        "производительность",
+        "эксперименты",
+        "кейсы"
+      ],
+      "path": "/posts/parallel-pytest-postgresql/",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "publication_status": "published",
+      "evidence_status": "Изменения влиты; локальное ускорение подтверждено тремя финальными прогонами, проверка GitHub успешна; долгосрочный эффект не измерен",
+      "public_sources": [
+        {
+          "title": "pytest-xdist: распределение тестов",
+          "url": "https://pytest-xdist.readthedocs.io/en/stable/distribution.html"
+        },
+        {
+          "title": "pytest-xdist: изоляция процессов",
+          "url": "https://pytest-xdist.readthedocs.io/en/stable/how-to.html"
+        },
+        {
+          "title": "PostgreSQL 16: CREATE DATABASE",
+          "url": "https://www.postgresql.org/docs/16/sql-createdatabase.html"
+        }
+      ],
+      "related": [
+        "github-actions-speed",
+        "distributed-test-runners",
+        "test-evidence-reuse"
+      ],
+      "prompts": [
+        "/prompts/#prompt-parallel-pytest-postgresql"
+      ],
+      "cover": "/assets/covers/parallel-pytest-postgresql.svg",
+      "categories": [
+        "Ускорение тестов и сборок"
+      ],
+      "summary": "Практический кейс: 394 → 127–130 секунд без сокращения тестов. Четыре процесса, отдельные базы PostgreSQL и устранение скрытых зависимостей между тестами."
     }
   ]
 }
