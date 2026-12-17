@@ -974,9 +974,9 @@
       ],
       "path": "/posts/github-actions-speed/",
       "published": "2026-12-11",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "publication_status": "published",
-      "evidence_status": "Первый этап влит и проверен на 5 прогонах; второй этап — эксперимент, успешный промежуточный прогон, окончательная приемка и слияние не подтверждены",
+      "evidence_status": "Оптимизации тестов влиты; сквозное автослияние и автовыкат подтверждены одним прогоном 17 декабря; новый массовый замер еще не проведен",
       "public_sources": [
         {
           "title": "github-actions-hacks",
@@ -993,13 +993,14 @@
         "distributed-test-runners"
       ],
       "prompts": [
-        "/prompts/#prompt-github-actions-speed"
+        "/prompts/#prompt-github-actions-speed",
+        "/prompts/#prompt-agent-delivery"
       ],
       "cover": "/assets/covers/github-actions-speed.svg",
       "categories": [
         "Ускорение тестов и сборок"
       ],
-      "summary": "Практические замеры: 217 → 138 секунд; второй эксперимент — база в памяти, распределение тестов и лимиты очереди GitHub Actions."
+      "summary": "Практические замеры: 217 → 138 секунд; распределение тестов, устранение конфликтов, автоматическая приемка, слияние и выкат. Первый сквозной прогон: 32 минуты против исторической медианы 87."
     },
     {
       "id": "31",
