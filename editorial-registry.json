@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Редакционный реестр. Даты в часовом поясе Москвы; исходные публикации двух первых материалов созданы 04.12 UTC, 05.12 МСК. Категории, теги и описания опубликованных материалов — единый источник каталога для пользователей и агентов.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "articles": [
     {
       "id": "01",
@@ -1045,6 +1045,52 @@
         "Ускорение тестов и сборок"
       ],
       "summary": "Практический кейс: 394 → 127–130 секунд без сокращения тестов. Четыре процесса, отдельные базы PostgreSQL и устранение скрытых зависимостей между тестами."
+    },
+    {
+      "id": "32",
+      "title": "Минус 82% стартового контекста: как я переношу управление ИИ-агентами в код",
+      "category": "Управление агентами",
+      "tags": [
+        "агенты",
+        "промпты",
+        "контекст",
+        "аудит",
+        "хуки",
+        "тестирование",
+        "регрессии",
+        "расходы",
+        "кейсы",
+        "Claude",
+        "Codex"
+      ],
+      "path": "/posts/agent-instructions-as-code/",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "publication_status": "published",
+      "evidence_status": "Echo AI: изменение принято в основную ветку; Лида: на независимой приемке. Снижение расходов и ускорение не измерены",
+      "public_sources": [
+        {
+          "title": "Rethinking Claude Code best practices — Anthropic",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+        }
+      ],
+      "related": [
+        "agent-rules-audit",
+        "agent-team",
+        "claude-hook-performance",
+        "model-routing",
+        "engineering-error-history",
+        "deterministic-automation"
+      ],
+      "prompts": [
+        "/prompts/#prompt-agent-instructions-as-code"
+      ],
+      "cover": "/assets/covers/agent-instructions-as-code.svg",
+      "categories": [
+        "Управление агентами",
+        "Самообучение и самоулучшение"
+      ],
+      "summary": "Практический кейс: фиксированное чтение 69 704 → 12 593 байт (−81,9%) плюс тематические разделы; AGENTS.md второго продукта 34 661 → 6 162 символа (на приемке). Автоматические проверки вместо накопления правил."
     }
   ]
 }
