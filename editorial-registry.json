@@ -1070,7 +1070,7 @@
       "published": "2026-12-18",
       "updated": "2026-12-20",
       "publication_status": "published",
-      "evidence_status": "Инструкции и изменения CI приняты; ускорение второго серверного набора измерено в экспериментальной ветке, перенос проверяется",
+      "evidence_status": "Инструкции и изменения CI приняты; рабочая ветка второго проекта: 28:01 → 21:21 по одной локальной паре, изменение тестов слито",
       "public_sources": [
         {
           "title": "Rethinking Claude Code best practices — Anthropic",
