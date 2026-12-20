@@ -1090,14 +1090,22 @@
         "deterministic-automation"
       ],
       "prompts": [
-        "/prompts/#prompt-agent-instructions-as-code"
+        "/prompts/#prompt-agent-instructions-as-code",
+        "/prompts/#prompt-transfer-context",
+        "/prompts/#prompt-transfer-checks",
+        "/prompts/#prompt-transfer-coordination",
+        "/prompts/#prompt-transfer-critical-path",
+        "/prompts/#prompt-transfer-cleanup",
+        "/prompts/#prompt-transfer-snapshots",
+        "/prompts/#prompt-transfer-shards",
+        "/prompts/#prompt-transfer-browser"
       ],
       "cover": "/assets/covers/agent-instructions-as-code.svg",
       "categories": [
         "Управление агентами",
         "Ускорение тестов и сборок"
       ],
-      "summary": "Два инженерных кейса: сокращение постоянных инструкций на 82%, ускорение серверных проверок и перераспределение тестов. Замеры, ограничения и промпт для повторения."
+      "summary": "Восемь концепций организации агентов и ускорения тестов с условиями применения, критериями приемки и копируемыми промптами для другого проекта."
     }
   ]
 }
