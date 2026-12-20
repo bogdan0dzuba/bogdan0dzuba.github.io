@@ -1100,7 +1100,7 @@
         "/prompts/#prompt-transfer-shards",
         "/prompts/#prompt-transfer-browser"
       ],
-      "cover": "/assets/covers/agent-instructions-as-code.svg",
+      "cover": "/assets/covers/agent-instructions-working-branch.svg",
       "categories": [
         "Управление агентами",
         "Ускорение тестов и сборок"
